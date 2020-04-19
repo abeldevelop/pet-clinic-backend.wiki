@@ -13,3 +13,15 @@ No tiene ninguna configuración adicional
 El código fuente se encuentra en la siguiente [ruta](https://github.com/abeldevelop/pet-clinic-backend/tree/develop/petclinic-servers/petclinic-discovery-server)
 
 No tiene ninguna configuración adicional
+
+## Admin Server
+
+El código fuente se encuentra en la siguiente [ruta](https://github.com/abeldevelop/pet-clinic-backend/tree/develop/petclinic-admin-server)
+
+No tiene ninguna configuración adicional
+
+## Spring Cloud Gateway
+
+El código fuente se encuentra en la siguiente [ruta](https://github.com/abeldevelop/pet-clinic-backend/tree/develop/petclinic-gateway-server)
+
+Configurada la ruta básica con Eureka
